@@ -1,0 +1,12 @@
+pandas==2.3.2
+tqdm==4.67.1
+fastapi==0.116.2
+uvicorn==0.35.0
+streamlit==1.49.1
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.56.1
+scikit-learn==1.7.2
+pillow==11.3.0
+requests==2.32.5
+faiss-cpu==1.12.0
